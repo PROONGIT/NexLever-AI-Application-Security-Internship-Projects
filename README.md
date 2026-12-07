@@ -38,7 +38,7 @@ Test AI features in business apps, such as chatbots and AI writers, for wrong an
 
 [**Task 2**](#task-2---10-ways-ai-apps-go-wrong) **- 10 WAYS AI APPS GO WRONG**
 
-[**Task 3**]() **.**
+[**Task 3**](#TASK-3---HOW-AI-CHATBOTS-ARE-TRICKED) **- HOW AI CHATBOTS ARE TRICKED**
 
 ---
 
@@ -1225,5 +1225,15 @@ Implement role-based access control and permission-aware document retrieval. Ens
 AI applications can improve business productivity, customer service, and decision-making. However, they can also introduce risks when they generate inaccurate information, access data without proper authorization, or perform actions without sufficient human control.
 The scenarios demonstrate that AI reliability depends not only on the quality of the model but also on the application's architecture, data management, access controls, testing procedures, and human oversight.
 The key principle is that business AI systems should retrieve verified information, respect user permissions, clearly communicate uncertainty, and require appropriate authorization before performing sensitive actions.
+
+---
+
+# TASK 3 - HOW AI CHATBOTS ARE TRICKED
+
+---
+
+##
+
+
 
 
