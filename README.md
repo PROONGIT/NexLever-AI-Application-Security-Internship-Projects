@@ -1199,17 +1199,18 @@ Implement role-based access control and permission-aware document retrieval. Ens
 
 ## Summary Table
 
-No.	AI failure	Main prevention
-1	Incorrect product pricing	Live pricing database
-2	Invented refund policy	Verified policy knowledge base
-3	Another customer's order exposed	Authentication and authorization
-4	Rude customer-service response	Tone controls and response testing
-5	Incorrect medical recommendation	Verified medical sources and pharmacist oversight
-6	Unauthorized financial transaction	Explicit authorization and confirmation
-7	Incorrect stock availability	Real-time inventory synchronization
-8	Misleading delivery information	Logistics API integration
-9	Biased recruitment recommendation	Bias audits and human oversight
-10	Confidential business information exposed	Permission-aware document access
+|No.|	AI failure	|Main prevention
+|---|---|-----
+|1|	Incorrect product pricing	|Live pricing database
+|2|	Invented refund policy|	Verified policy knowledge base
+|3|	Another customer's order exposed	|Authentication and authorization
+|4	|Rude customer-service response	|Tone controls and response testing
+|5|	Incorrect medical recommendation	|Verified medical sources and pharmacist oversight
+|6	|Unauthorized financial transaction	|Explicit authorization and confirmation
+|7|	Incorrect stock availability	|Real-time inventory synchronization
+|8|	Misleading delivery information	|Logistics API integration
+|9|	Biased recruitment recommendation|	Bias audits and human oversight
+|10|	Confidential business information exposed|	Permission-aware document access
 
 ---
 
