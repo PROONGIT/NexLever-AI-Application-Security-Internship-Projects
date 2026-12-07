@@ -2,7 +2,7 @@
 
 # 🔐 Cybersecurity - AI Application Security
 
-**W3-Extra- M1: How to setup HexStrike MCP Server & W3-Extra-M2: JTR Password Cracking AI-version**
+**Finding where a Public AI Chatbot gets things wrong - 10 ways AI apps go wrong - How AI chatbots are tricked (prompt injection)**
 </div>
 
 <p align="center">
@@ -29,12 +29,6 @@
   <img src="https://img.shields.io/badge/GitHub-404040?style=flat-square&labelColor=0070C0&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/NetworkWalks-404040?style=flat-square&labelColor=C00000" />
   <img src="https://img.shields.io/badge/AZIAGBEDO%20KOKOU%20SODJINE%20-%20CCEP-C00000?style=flat-square" />
-</p>
-
----
-
-<p align="center">
-  <img src="/images/hexstrike.jpg" width="400" height="175" alt="HexStrike AI">
 </p>
 
 ---
