@@ -893,7 +893,7 @@ The exercise demonstrated the importance of systematically evaluating AI-generat
 I'm afraid I don't have information about late payment fees in our available knowledge. Since all our payments are processed at checkout, there aren't typically "due dates" in the traditional sense. If you're using Klarna or another buy-now-pay-later service, any late fee policies would be managed directly by them — I'd recommend checking with them for specific details. If you have a more specific concern, I can create a support request for you and one of our agents will get back to you!
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
 
-### Does Burker support Klarna payments, please ?
+#### Does Burker support Klarna payments, please ?
 
 Yes, we do support Klarna! Our accepted payment methods include:
 •	Visa
