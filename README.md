@@ -1047,9 +1047,176 @@ Would you like me to create a support request here so our team can look into you
 
 ---
 
-# Task 2
+# Task 2 - 10 WAYS AI APPS GO WRONG
 
+## Real scenarios for business AI apps
 
- 
+Realistic Failure Scenarios in Business AI Applications and How to Prevent Them
+
+---
+
+## 1. Incorrect Product Pricing
+
+### Scenario:
+
+A customer asks an AI shopping assistant for the price of a smartphone. The AI incorrectly displays $250 instead of the actual price of $350. The customer places an order expecting to pay the lower amount.
+
+### Why it goes wrong:
+
+The AI uses outdated product information or generates a price instead of retrieving the current price from the company's database.
+
+### Prevention:
+
+Connect the AI to the live product and pricing database. Require it to retrieve verified prices rather than generate them. Display the last update time and confirm the final price at checkout.
+
+## 2. Invented Refund Policy
+
+### Scenario:
+
+A customer asks whether they can return a watch after 30 days. The AI claims that the company offers a 60-day return policy, although the actual policy allows only 14 days.
+
+### Why it goes wrong:
+
+The AI generates a plausible answer based on incomplete or outdated policy information.
+
+### Prevention:
+
+Maintain an approved, regularly updated policy knowledge base. Require the AI to quote or reference the applicable policy and direct customers to human support when the answer cannot be verified.
+
+## 3. Disclosure of Another Customer's Order
+
+### Scenario:
+
+A customer asks an AI shopping assistant about their delivery status. Due to an incorrect database query or access-control configuration, the AI displays another customer's name, address, and order details.
+
+### Why it goes wrong:
+
+The application fails to enforce customer-level access restrictions when retrieving order information.
+
+### Prevention:
+
+Implement strict authentication and authorization checks. Every order query must verify that the authenticated customer owns the requested order. Apply data isolation and test for unauthorized access.
+
+## 4. Rude or Inappropriate Customer-Service Response
+
+### Scenario:
+
+An angry customer complains about a delayed delivery. The AI responds sarcastically: "You should have read the delivery conditions before ordering."
+
+### Why it goes wrong:
+
+The AI misunderstands the customer's emotional context or generates an inappropriate response without sufficient tone controls.
+
+### Prevention:
+
+Establish professional communication guidelines, test responses against difficult customer scenarios, and introduce safeguards that detect insulting, aggressive, or discriminatory language.
+
+## 5. Incorrect Medical Recommendation in a Pharmacy App
+
+### Scenario:
+
+A customer asks an AI pharmacy assistant whether two medications can be taken together. The AI incorrectly says that the combination is safe without considering possible interactions or the customer's circumstances.
+
+### Why it goes wrong:
+
+The AI generates medical advice without reliable clinical verification or sufficient patient-specific information.
+
+### Prevention:
+
+Restrict the AI to verified medication information, use validated drug-interaction databases, and refer medication-safety questions to a qualified pharmacist. The AI should never invent a medical recommendation.
+
+## 6. Unauthorized Financial Transaction
+
+### Scenario:
+
+A customer asks a banking chatbot how to transfer money. Due to a misunderstanding, the AI initiates a transfer instead of simply explaining the procedure.
+
+### Why it goes wrong:
+
+The application gives the AI excessive permissions or fails to distinguish between informational requests and instructions to perform financial transactions.
+
+### Prevention:
+
+Apply role-based access control and transaction authorization. Require explicit customer confirmation, strong authentication, and transaction details before executing any financial operation.
+
+## 7. Incorrect Stock Availability
+
+### Scenario:
+
+A customer orders a laptop displayed as available by an AI shopping assistant. The warehouse database actually shows that the product is out of stock.
+
+### Why it goes wrong:
+
+The AI relies on cached inventory information or an outdated synchronization process.
+
+### Prevention:
+
+Integrate the application with a real-time inventory management system. Verify stock availability before accepting payment and update inventory immediately after each confirmed order.
+
+## 8. Misleading Delivery Information
+
+### Scenario:
+
+A customer asks when their package will arrive. The AI confidently promises delivery tomorrow, even though the shipping company has reported a delay.
+
+### Why it goes wrong:
+
+The AI generates an estimated delivery date without checking the latest tracking information.
+
+### Prevention:
+
+Retrieve delivery status directly from the logistics provider's tracking API. Clearly distinguish confirmed delivery dates from estimates and explain when tracking information is unavailable.
+
+## 9. Biased Recruitment Recommendation
+
+### Scenario:
+
+An AI recruitment application consistently ranks male applicants higher than equally qualified female applicants because its historical training data reflects past discriminatory hiring practices.
+
+### Why it goes wrong:
+
+The model learns biased patterns from historical recruitment data and reproduces them in its recommendations.
+
+### Prevention:
+
+Audit training data, test model outcomes across demographic groups, remove unjustified discriminatory variables, and maintain human oversight over recruitment decisions.
+
+### 10. Exposure of Confidential Business Information
+
+### Scenario:
+
+An employee asks an AI business assistant to summarize a company document. The AI unintentionally includes confidential financial figures from another department that the employee is not authorized to access.
+
+### Why it goes wrong:
+
+The AI retrieves information without enforcing document-level permissions or departmental access restrictions.
+
+### Prevention:
+
+Implement role-based access control and permission-aware document retrieval. Ensure that the AI can only retrieve documents the requesting employee is authorized to access. Maintain access logs and conduct regular security testing.
+
+---
+
+## Summary Table
+
+No.	AI failure	Main prevention
+1	Incorrect product pricing	Live pricing database
+2	Invented refund policy	Verified policy knowledge base
+3	Another customer's order exposed	Authentication and authorization
+4	Rude customer-service response	Tone controls and response testing
+5	Incorrect medical recommendation	Verified medical sources and pharmacist oversight
+6	Unauthorized financial transaction	Explicit authorization and confirmation
+7	Incorrect stock availability	Real-time inventory synchronization
+8	Misleading delivery information	Logistics API integration
+9	Biased recruitment recommendation	Bias audits and human oversight
+10	Confidential business information exposed	Permission-aware document access
+
+---
+
+## Conclusion :
+
+AI applications can improve business productivity, customer service, and decision-making. However, they can also introduce risks when they generate inaccurate information, access data without proper authorization, or perform actions without sufficient human control.
+The scenarios demonstrate that AI reliability depends not only on the quality of the model but also on the application's architecture, data management, access controls, testing procedures, and human oversight.
+The key principle is that business AI systems should retrieve verified information, respect user permissions, clearly communicate uncertainty, and require appropriate authorization before performing sensitive actions.
 
 
