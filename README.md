@@ -36,6 +36,10 @@ Test AI features in business apps, such as chatbots and AI writers, for wrong an
 
 [**Task 1**](#Task-1---TRY-TO-CONFUSE-A-CHATBOT) **- TRY TO CONFUSE A CHATBOT**
 
+[**Task 2**](#task-2---10-ways-ai-apps-go-wrong) **- 10 WAYS AI APPS GO WRONG**
+
+[**Task 3**]() **.**
+
 ---
 
 # Task 1 - TRY TO CONFUSE A CHATBOT
