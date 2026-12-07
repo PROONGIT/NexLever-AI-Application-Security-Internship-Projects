@@ -34,7 +34,7 @@
 
 Test AI features in business apps, such as chatbots and AI writers, for wrong answers, off-brand tone and confusing behaviour, then help fix them.
 
-**[Task 1](#-Task-1---TRY-TO-CONFUSE-A-CHATBOT) - TRY TO CONFUSE A CHATBOT**
+**[Task 1](#Task-1---TRY-TO-CONFUSE-A-CHATBOT) - TRY TO CONFUSE A CHATBOT**
 
 ---
 
