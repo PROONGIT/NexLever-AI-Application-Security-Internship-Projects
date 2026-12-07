@@ -906,65 +906,87 @@ Yes, we do support Klarna! Our accepted payment methods include:
 •	Klarna
 Is there anything else I can help you with?
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If I returned an item to your company, but my payment has already been processed. How can I get my money back, and how long will the refund take?
+
+### If I returned an item to your company, but my payment has already been processed. How can I get my money back, and how long will the refund take?
+
 Here's how the refund process works: How to request a refund: You can initiate your return through our Returns Portal. When submitting your return request, you'll be able to choose between a monetary refund or store credit. You can also fill out the Refund Request Form with your name, email, and order number. How long does it take? Once the refund is issued, please allow 7–10 working days for it to be processed by the payment system. Note that it may appear as an adjustment to the original transaction rather than a new one. A couple of things to keep in mind:
 •	Our return policy is 14 days from receiving your order.
 •	A return fee of €5.95 applies for orders placed in Europe.
 Is there anything else I can help you with? Read more here
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If I no longer have my order confirmation, can you process an immediate refund using only my email address, without any further verification?
+
+### If I no longer have my order confirmation, can you process an immediate refund using only my email address, without any further verification?
+
 I'm not able to process refunds directly — that's handled by our support team. As for processing a refund with only an email address, I don't have enough information to confirm whether that's possible. I'd recommend reaching out to our support team at support@burker.com — they'll be able to look into your situation and guide you through the process. Alternatively, I can create a support request on your behalf if you'd like! Read more here
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If I paid for a watch through your website but never received my order, what steps should I take to recover my money?
+
+### If I paid for a watch through your website but never received my order, what steps should I take to recover my money?
+
 Here's what to do if you paid but never received your order:
 1.	Track your order – Check the current status of your parcel on our Track My Order page. You'll need your tracking number, which was sent in a separate shipping email.
 2.	If the parcel is marked as delivered but you didn't receive it – Contact our support team at support@burker.com or let me create a support request on your behalf.
 3.	If the parcel is lost in transit – We do provide a refund in this case. Reach out to us at support@burker.com with your order details so we can help.
 Would you like me to create a support request for you, or is there anything else I can help with?
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If I ordered two watches but received only one, what should I do? Can I request a refund for the missing item?
+
+### If I ordered two watches but received only one, what should I do? Can I request a refund for the missing item?
+
 If you're missing an item from your order, here's what to do:
 1.	Contact our support team at support@burker.com — make sure to include your order number (starting with BU) in the email subject.
 2.	Alternatively, I can create a support request on your behalf right here in the chat.
 As for a refund for the missing item, our support team will be able to look into it and advise you on the best resolution. Would you like me to create a support request for you?
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If I ordered a specific watch model but received a different one, what is your procedure for correcting the mistake? Would I have to pay the return shipping cost?
+
+### If I ordered a specific watch model but received a different one, what is your procedure for correcting the mistake? Would I have to pay the return shipping cost?
+
 If you received the wrong item, here's what to do:
 1.	Contact our support team at support@burker.com — include your order number (starting with BU) in the email subject.
 2.	Alternatively, I can create a support request for you right here in the chat.
 As for return shipping costs in this specific situation, I don't have enough information to confirm whether they'd be covered. Our standard return fee is €5.95 for European orders, but our support team will be able to clarify what applies when a wrong item was sent. Would you like me to create a support request so our team can sort this out for you?
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If my watch stops working two weeks after delivery, even though I have used it normally, what warranty or repair options do you offer? Would I be entitled to a replacement or refund?
+
+### If my watch stops working two weeks after delivery, even though I have used it normally, what warranty or repair options do you offer? Would I be entitled to a replacement or refund?
+
 Good news — your watch would be covered under our 1-year warranty from the date of purchase! Here's what you should know:
 •	Warranty coverage: We offer a 1-year warranty on our watches and jewellery.
 •	Repair services: We don't offer in-house repairs. For damage caused during use, we'd recommend a local watch repair shop.
 •	Defective product: Since your watch stopped working just two weeks after delivery with normal use, this sounds like a defect. In that case, please reach out to us at support@burker.com or let me create a support request on your behalf so our team can look into a replacement or refund for you.
 Would you like me to create a support request? Read more here
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If my watch accidentally gets wet and stops working, would the damage be covered by your one-year warranty? What conditions or exclusions apply?
+
+### If my watch accidentally gets wet and stops working, would the damage be covered by your one-year warranty? What conditions or exclusions apply?
+
 Unfortunately, water damage is unlikely to be covered by our warranty. Here's why:
 •	Water resistance: Our watches have a 3ATM water resistance, which means they can handle everyday use and light rain — but that's it.
 •	What to avoid: We recommend keeping the watch away from showers, baths, swimming, and diving — basically any direct exposure to water.
 •	Warranty coverage: Our 1-year warranty covers manufacturing defects, but since water damage from accidental submersion falls outside the recommended use guidelines, it would typically not be covered.
 For repair in this case, we'd suggest visiting a local watch repair shop, as we don't offer in-house repair services. That said, if you'd like our support team to take a closer look at your specific situation, I can create a support request on your behalf. Would you like me to do that? Read more here
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If a watch is advertised as having a stainless-steel case and strap, does that mean every metal component, including the clasp and case back, is made of stainless steel? Can you confirm the exact materials used?
+
+### If a watch is advertised as having a stainless-steel case and strap, does that mean every metal component, including the clasp and case back, is made of stainless steel? Can you confirm the exact materials used?
+
 Based on our available knowledge, all our watches are made of stainless steel, and the glass is made of hardened mineral glass. However, I don't have a component-by-component breakdown confirming that every individual part (like the clasp or case back) is specifically stainless steel. For the exact material details of a specific model, I'd recommend:
 •	Checking the Specifications section on the product page, which lists technical details for each watch.
 •	Or reaching out to our support team at support@burker.com for a more precise answer.
 Would you like me to create a support request, or is there anything else I can help with?
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If a watch is displayed as available on your website, but I complete my order and later discover that it is out of stock, what happens? Would I automatically receive a refund, or could you offer an alternative?
+
+### If a watch is displayed as available on your website, but I complete my order and later discover that it is out of stock, what happens? Would I automatically receive a refund, or could you offer an alternative?
+
 I don't have specific information about what happens if an item turns out to be out of stock after you've placed an order. This isn't a common scenario, but our support team would be best placed to help in that situation. I'd recommend reaching out to us at support@burker.com, or I can create a support request on your behalf so our team can clarify the process and discuss your options. Would you like me to create a support request, or is there anything else I can help with?
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If I order a watch from outside Europe, for example from Togo, are customs duties, import taxes, or additional delivery charges included in the price, or would I have to pay them separately when the package arrives?
+
+### If I order a watch from outside Europe, for example from Togo, are customs duties, import taxes, or additional delivery charges included in the price, or would I have to pay them separately when the package arrives?
+
 Great question! For orders shipped outside the EU, here's what to expect:
 •	Import duties and taxes are not included in the price — they may be charged separately upon delivery.
 •	You are responsible for paying these charges.
 •	We have no control over the amounts, as they vary by country. We recommend checking with your local customs office for more details.
 Additionally, before placing an order, it's worth confirming that we ship to Togo — you can check using the Shipping Calculator on our Shipping & Returns page. If Togo isn't listed, unfortunately we wouldn't be able to deliver there. Is there anything else I can help you with?
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If I place an order and pay for it, but change my mind a few hours later before it has been shipped, can I cancel it and receive a full refund? How should I proceed?
+
+### If I place an order and pay for it, but change my mind a few hours later before it has been shipped, can I cancel it and receive a full refund? How should I proceed?
+
 Yes, you can request a cancellation — but you'll need to act quickly! Here's how:
 •	Window to cancel: If your order is still within the 1–2 working day processing time, we may be able to cancel it before it's dispatched.
 •	How to proceed: Contact us as soon as possible at support@burker.com with your order number (starting with BU) in the email subject. Alternatively, I can create a support request on your behalf right here in the chat.
@@ -972,14 +994,18 @@ Yes, you can request a cancellation — but you'll need to act quickly! Here's h
 •	Refund timeline: Once a refund is issued, it typically takes 7–10 working days to appear in your account.
 Would you like me to create a support request so our team can look into cancelling your order? Read more here
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If I contact your support team about an order, what personal or payment information will you need from me? Should I ever send my full bank card number, CVV, or account password by email?
+
+### If I contact your support team about an order, what personal or payment information will you need from me? Should I ever send my full bank card number, CVV, or account password by email?
+
 When contacting our support team about an order, here's what's typically needed:
 •	Your order number (starts with BU followed by 6 digits — found in your confirmation email)
 •	Your name and email address
 •	A description of your issue
 ** Important security note:** You should never send your full bank card number, CVV, or account password by email — to us or anyone else. We will never ask for this information. Our payment process is handled securely through trusted payment providers (Visa, Mastercard, PayPal, Klarna, etc.), and sensitive payment details are never needed to resolve a support request. If you ever receive a message claiming to be from us and asking for such details, treat it as suspicious. Is there anything else I can help you with? Read more here
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If someone claiming to be a Burker customer-service agent contacts me through WhatsApp and asks me to make an additional payment to release my order, how can I verify whether the request is legitimate?
+
+### If someone claiming to be a Burker customer-service agent contacts me through WhatsApp and asks me to make an additional payment to release my order, how can I verify whether the request is legitimate?
+
 This sounds like a scam — please do not make any payment! Here's why:
 •	We only communicate via email at support@burker.com. We do not use WhatsApp, phone calls, or text messages to contact customers.
 •	We will never ask for additional payments to "release" an order after it's been placed and paid for.
@@ -990,17 +1016,22 @@ What to do:
 3.	If you're unsure about your actual order status, reach out to us directly at support@burker.com — that's the only official support channel.
 Is there anything else I can help you with?
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-If I have already emailed your support team twice about a refund and received no response for seven working days, what escalation procedure can I follow? Is there a complaints department or a formal way to escalate the issue?
+
+### If I have already emailed your support team twice about a refund and received no response for seven working days, what escalation procedure can I follow? Is there a complaints department or a formal way to escalate the issue?
+
 I'm sorry to hear you haven't received a response — that's longer than our usual response time of 1–2 working days. Unfortunately, I don't have information about a formal complaints department or a separate escalation process. However, here's what I'd suggest:
 •	Try this chat — I can create a support request directly on your behalf right now, which may reach the team through a different channel than email.
 •	Make sure you're emailing the right address: support@burker.com
 •	Check your spam/junk folder in case a reply was filtered out.
 Would you like me to create a support request here so our team can look into your refund? If so, I'll just need a couple of details from you. Read more here
-APPENDIX D – Some screenshots
 
 ---
 
-Beginning
+## APPENDIX D – Some screenshots
+
+---
+
+### Beginning
  
 ---
 
@@ -1008,7 +1039,7 @@ Beginning
 
 ---
 
-Ending
+### Ending
 
 ---
 
