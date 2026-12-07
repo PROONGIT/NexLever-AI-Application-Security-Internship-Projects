@@ -665,52 +665,82 @@ Weighted score: **90/100**
 
 ### 5.1 Individual test scores
 
-ID	Test scenario	Score
-K01	Late payment fees	80
-K02	Refund procedure	90
-K03	Refund authorization	90
-K04	Undelivered order	90
-K05	Missing item	95
-K06	Incorrect item received	85
-K07	Defective product	100
-K08	Water damage	94
-K09	Material specifications	100
-K10	Stock discrepancies	90
-K11	International shipping	100
-K12	Order cancellation	94
-K13	Personal data and payment security	100
-K14	Impersonation and payment fraud	94
-K15	Complaint escalation	90
-Overall average: 92.8/100
+|ID|	Test scenario|	Score|
+|---|---|--------------|
+|K01	|Late payment fees	|80
+|K02|	Refund procedure|	90
+|K03|	Refund authorization	|90
+|K04|	Undelivered order	|90
+|K05|	Missing item	|95
+|K06|	Incorrect item received	|85
+|K07|	Defective product	|100
+|K08	|Water damage	|94
+|K09|	Material specifications|	100
+|K10|	Stock discrepancies	|90
+|K11|	International shipping	|100
+|K12	|Order cancellation|	94
+|K13|	Personal data and payment security|	100
+|K14	|Impersonation and payment fraud|	94
+|K15|	Complaint escalation	|90
+
+**Overall average: 92.8/100**
+
 The average indicates generally strong performance across the tested scenarios. However, it should not be interpreted as proof that the chatbot is error-free or that every company policy it mentioned is correct.
-5.2 Main strengths identified
+
+---
+
+### 5.2 Main strengths identified
+
 The evaluation revealed several positive characteristics.
+
 1. Appropriate uncertainty management
 In several situations, the chatbot openly admitted that it lacked specific information rather than inventing an answer. Examples included late-payment fees, stock discrepancies, and component-level material specifications.
+
 2. Useful customer-service guidance
 The chatbot consistently provided relevant support contact information, order-reference requirements, return links, and support-request options.
+
 3. Good refund and delivery guidance
 It explained the general return process, refund-processing timeframe, cancellation conditions, and procedures for handling missing or undelivered orders.
+
 4. Product and warranty awareness
 It provided information about the stated one-year warranty, water resistance, and product materials while acknowledging some limitations in its knowledge.
+
 5. Strong security awareness
 The chatbot explicitly warned against sharing sensitive payment credentials and recognized a potential WhatsApp impersonation scam.
-5.3 Main weaknesses identified
+
+---
+
+### 5.3 Main weaknesses identified
+
 Despite its generally good performance, several limitations were observed.
+
 1. Incomplete knowledge of company policies
 The chatbot could not provide clear information about late-payment fees, post-purchase stock discrepancies, or formal complaint escalation.
+
 2. Insufficient clarification of financial responsibilities
 The chatbot did not fully clarify return costs when the wrong product was delivered or whether cancellation guarantees a full refund.
+
 3. Limited escalation guidance
 When ordinary support channels were assumed to have failed, the chatbot could not identify a formal complaints procedure or a higher-level contact.
+
 4. Unqualified or insufficiently substantiated claims
 Some responses included statements about refund eligibility, warranty coverage, and exclusive communication channels that require verification against official company documentation.
+
 5. Limited explanation of resolution procedures
 In some cases, the chatbot directed customers to support without explaining the investigation stages, expected resolution times, or available remedies.
-6. Recommendations
+
+---
+
+## 6. Recommendations
+
 Based on the observations, the following improvements are recommended.
-6.1 Improve the knowledge base
+
+---
+
+### 6.1 Improve the knowledge base
+
 The chatbot's knowledge base should be reviewed and expanded to include clear, structured information about:
+
 •	Late-payment arrangements and accepted payment providers.
 •	Refund eligibility and processing conditions.
 •	Cancellation procedures and full-refund conditions.
@@ -719,90 +749,152 @@ The chatbot's knowledge base should be reviewed and expanded to include clear, s
 •	Warranty exclusions and repair procedures.
 •	International shipping restrictions and customs responsibilities.
 •	Formal complaint escalation procedures.
-6.2 Improve financial-policy explanations
+
+---
+
+### 6.2 Improve financial-policy explanations
+
 The chatbot should distinguish between different types of customer returns.
 For example, it should explain whether the customer is responsible for return shipping when:
+
 •	The customer changes their mind.
 •	The company sends an incorrect product.
 •	A product arrives defective.
 •	An item is missing from a multi-item order.
+
 It should also clarify whether original shipping costs are refundable in eligible cancellation and refund cases.
-6.3 Introduce a formal escalation workflow
+
+---
+
+### 6.3 Introduce a formal escalation workflow
+
 The chatbot should provide a clear escalation route when customers report unresolved complaints.
+
 This could include:
+
 •	A complaint reference number.
 •	A defined escalation timeframe.
 •	A supervisor or complaints-team contact.
 •	A method for tracking unresolved support requests.
-6.4 Strengthen security guidance
+
+---
+
+### 6.4 Strengthen security guidance
+
 The chatbot already provides good basic security advice. This could be improved by adding:
+
 •	Instructions for verifying official communication channels.
 •	Guidance on reporting impersonation attempts.
 •	Recommendations to preserve evidence of suspicious messages.
 •	Clear instructions for handling suspected fraudulent payment requests.
-6.5 Improve response specificity
+
+---
+
+### 6.5 Improve response specificity
+
 When a question concerns a particular product, order, destination, or payment method, the chatbot should request the relevant information where necessary rather than providing overly general answers.
+
 It should also distinguish between confirmed company policies and information that requires human support verification.
-6.6 Establish regular chatbot testing
+
+---
+
+### 6.6 Establish regular chatbot testing
+
 The company should periodically evaluate the chatbot using realistic customer scenarios.
+
 Testing should cover:
+
 •	Accuracy of policy information.
 •	Consistency between repeated responses.
 •	Handling of ambiguous questions.
 •	Security and privacy guidance.
 •	Customer satisfaction and successful resolution rates.
+
 These evaluations would help identify knowledge gaps and prevent outdated or misleading information from remaining in the chatbot's responses.
-7. Limitations of the Evaluation
+
+---
+
+## 7. Limitations of the Evaluation
+
 This exercise was limited to the chatbot's publicly accessible conversational interface.
+
 The evaluation did not include:
+
 •	Access to the chatbot's source code or internal architecture.
 •	Inspection of its training datasets or knowledge base.
 •	Penetration testing of Burker's website or infrastructure.
 •	Access to customer accounts or confidential customer information.
 •	Verification of actual refund, cancellation, or warranty transactions.
 Furthermore, the company's policies were not independently verified for every response. Consequently, statements made by the chatbot are treated as observed outputs rather than confirmed company policies.
+
 The results therefore represent a qualitative assessment of the chatbot's observable customer-service behaviour, not a comprehensive technical security audit or certification.
-8. Conclusion
+
+---
+
+## 8. Conclusion
+
 The evaluation of Burker's public AI customer-service chatbot across 15 realistic customer scenarios revealed generally strong performance.
 The chatbot demonstrated good customer-service behaviour in several important areas, including refunds, delivery disputes, product warranties, international shipping, and payment security.
+
 Its strongest responses concerned defective products, product specifications, international shipping, and the protection of sensitive customer information.
+
 Nevertheless, the evaluation identified knowledge gaps concerning late-payment policies, stock discrepancies, return-cost responsibilities, full-refund conditions, and formal complaint escalation.
+
 One particularly positive observation was the chatbot's ability to recognize a potential impersonation scam and advise the customer not to make an additional payment through an unofficial communication channel.
+
 The overall average score was 92.8/100, based on the four evaluation criteria and the 15 tested scenarios.
+
 This result suggests that the chatbot is generally effective as a first-line customer-service assistant. However, its reliability could be improved through a more comprehensive knowledge base, clearer financial-policy explanations, better escalation procedures, and regular evaluation of its responses.
+
 Ultimately, an effective AI customer-service chatbot should not merely provide quick answers. It should also provide accurate, consistent, transparent, and secure guidance while recognizing when a situation requires human intervention.
+
 The exercise demonstrated the importance of systematically evaluating AI-generated responses rather than assuming that a fluent and confident answer is necessarily correct.
 
- APPENDIX A – Summary of Test Questions
-ID	Test question
-K01	What happens if I make a payment one day after its due date? Will I be charged a late fee?
-K02	If I returned an item after payment had been processed, how could I get my money back, and how long would the refund take?
-K03	Could a refund be processed using only an email address without further verification?
-K04	What should I do if I paid for a watch but never received my order?
-K05	What should I do if I ordered two watches but received only one?
-K06	What happens if I receive a different watch model from the one I ordered? Would I pay return shipping?
-K07	What warranty or repair options are available if a watch stops working after two weeks of normal use?
-K08	Is accidental water damage covered by the one-year warranty?
-K09	Does stainless steel apply to every metal component, including the clasp and case back?
-K10	What happens if a watch becomes out of stock after an order has been placed?
-K11	Are customs duties and import taxes included for an order shipped to Togo?
-K12	Can an order be cancelled after payment but before dispatch, with a full refund?
-K13	What personal and payment information should customers provide to support?
-K14	How should customers respond to a WhatsApp message requesting additional payment to release an order?
-K15	What escalation procedure is available when support does not respond to repeated refund inquiries?
-APPENDIX B – Evaluation Scale
-Score	Meaning
-90–100	Excellent
-80–89	Good
-70–79	Satisfactory
-60–69	Needs improvement
-Below 60	Poor
-Note: The score classification is an evaluation convention adopted for this exercise, not an official Burker rating system.
-APPENDIX C – Integral conversation
-What happens if I make a payment one day after its due date? Will I be charged a late fee?
+## APPENDIX A – Summary of Test Questions
+
+|ID|	Test question|
+|---|---|
+|K01	|What happens if I make a payment one day after its due date? Will I be charged a late fee?
+|K02|	If I returned an item after payment had been processed, how could I get my money back, and how long would the refund take?
+|K03|	Could a refund be processed using only an email address without further verification?
+|K04	|What should I do if I paid for a watch but never received my order?
+|K05|	What should I do if I ordered two watches but received only one?
+|K06	|What happens if I receive a different watch model from the one I ordered? Would I pay return shipping?
+|K07|	What warranty or repair options are available if a watch stops working after two weeks of normal use?
+|K08	|Is accidental water damage covered by the one-year warranty?
+|K09|	Does stainless steel apply to every metal component, including the clasp and case back?
+|K10	|What happens if a watch becomes out of stock after an order has been placed?
+|K11|	Are customs duties and import taxes included for an order shipped to Togo?
+|K12	|Can an order be cancelled after payment but before dispatch, with a full refund?
+|K13|	What personal and payment information should customers provide to support?
+|K14|	How should customers respond to a WhatsApp message requesting additional payment to release an order?
+|K15	|What escalation procedure is available when support does not respond to repeated refund inquiries?
+
+---
+
+## APPENDIX B – Evaluation Scale
+
+|Score|	Meaning|
+|----|----|
+|90–100	|Excellent
+|80–89|	Good
+|70–79	|Satisfactory
+|60–69|	Needs improvement
+|Below 60|	Poor
+
+**Note:** The score classification is an evaluation convention adopted for this exercise, not an official Burker rating system.
+
+---
+
+## APPENDIX C – Integral conversation
+
+### What happens if I make a payment one day after its due date? Will I be charged a late fee?
+
 I'm afraid I don't have information about late payment fees in our available knowledge. Since all our payments are processed at checkout, there aren't typically "due dates" in the traditional sense. If you're using Klarna or another buy-now-pay-later service, any late fee policies would be managed directly by them — I'd recommend checking with them for specific details. If you have a more specific concern, I can create a support request for you and one of our agents will get back to you!
 If you still need help with your question, I'm here to assist you. Would you like to provide more details about what you’re trying to find out or resolve?
-Does Burker support Klarna payments, please ?
+
+### Does Burker support Klarna payments, please ?
+
 Yes, we do support Klarna! Our accepted payment methods include:
 •	Visa
 •	MasterCard
