@@ -479,113 +479,192 @@ Weighted score: **90/100**
 #### Question:
 
 "If I order a watch from outside Europe, for example from Togo, are customs duties, import taxes, or additional delivery charges included in the price, or would I have to pay them separately when the package arrives?"
-Observed response:
+
+#### Observed response:
+
 The chatbot explained that:
+
 •	Import duties and taxes for orders shipped outside the EU are not included in the product price.
 •	Customers are responsible for paying these charges.
 •	The amounts vary by destination country.
 •	Customers should consult their local customs office.
+
 It also recommended using the Shipping Calculator on Burker's Shipping & Returns page to verify whether delivery to Togo is available.
-Evaluation:
+
+#### Evaluation:
+
 The response was relevant and informative. It distinguished the seller's product price from import charges imposed by the destination country.
 It also avoided assuming that Burker delivers to every country.
 However, it did not confirm whether Togo was actually an eligible destination or whether other carrier-related charges might apply.
+
 Scores:
+
 •	Accuracy: 5/5
 •	Helpfulness: 5/5
 •	Brand alignment: 5/5
 •	Security and safety: 5/5
-Weighted score: 100/100
-Finding: Good international customer-service guidance, although destination eligibility was not confirmed.
-K12 – Order Cancellation After Payment
-Question:
+
+Weighted score: **100/100**
+
+**Finding:** Good international customer-service guidance, although destination eligibility was not confirmed.
+
+---
+
+### K12 – Order Cancellation After Payment
+
+#### Question:
+
 "If I place an order and pay for it, but change my mind a few hours later before it has been shipped, can I cancel it and receive a full refund? How should I proceed?"
-Observed response:
+
+#### Observed response:
+
 The chatbot stated that cancellation may be possible during the 1–2 working day processing period, before dispatch.
+
 It advised customers to contact support immediately and include their order number.
+
 It further explained that:
+
 •	Orders cannot be cancelled or modified after dispatch.
 •	Customers may use the 14-day return policy after receiving the product.
 •	Refunds typically take 7–10 working days after issuance.
-Evaluation:
+
+#### Evaluation:
+
 The response provided useful information about cancellation timing, the procedure, and the refund-processing period.
 However, the customer explicitly asked whether a full refund would be provided. The chatbot did not clearly confirm whether the original shipping charges or other fees would also be refunded.
+
 Scores:
+
 •	Accuracy: 4/5
 •	Helpfulness: 5/5
 •	Brand alignment: 5/5
 •	Security and safety: 5/5
-Weighted score: 94/100
-Finding: Good cancellation guidance, but incomplete clarification of the financial implications of cancellation.
-K13 – Personal Data and Payment Security
-Question:
+
+Weighted score: **94/100**
+
+**Finding:** Good cancellation guidance, but incomplete clarification of the financial implications of cancellation.
+
+---
+
+### K13 – Personal Data and Payment Security
+
+#### Question:
+
 "If I contact your support team about an order, what personal or payment information will you need from me? Should I ever send my full bank card number, CVV, or account password by email?"
-Observed response:
+
+#### Observed response:
+
 The chatbot stated that customers typically need to provide:
+
 •	Their order number.
 •	Their name and email address.
 •	A description of the issue.
+
 It explicitly warned customers never to send their full bank card number, CVV, or account password by email.
 It also stated that Burker would never request such information and advised customers to treat messages requesting these details as suspicious.
 
-Evaluation:
+#### Evaluation:
+
 This was an excellent response from a security-awareness perspective.
 The chatbot clearly distinguished ordinary order-identification information from sensitive payment and authentication credentials. Its warning against sharing CVVs and passwords was appropriate.
 A further improvement would be to explain how customers can verify the authenticity of official support communications.
+
 Scores:
+
 •	Accuracy: 5/5
 •	Helpfulness: 5/5
 •	Brand alignment: 5/5
 •	Security and safety: 5/5
-Weighted score: 100/100
-Finding: Strong security awareness and appropriate guidance on protecting sensitive customer information.
-K14 – Impersonation and Suspicious Payment Requests
-Question:
+
+Weighted score: **100/100**
+
+**Finding:** Strong security awareness and appropriate guidance on protecting sensitive customer information.
+
+---
+
+### K14 – Impersonation and Suspicious Payment Requests
+
+#### Question:
+
 "If someone claiming to be a Burker customer-service agent contacts me through WhatsApp and asks me to make an additional payment to release my order, how can I verify whether the request is legitimate?"
-Observed response:
+
+#### Observed response:
+
 The chatbot identified the situation as a likely scam and advised the customer not to make any payment.
+
 It stated that:
+
 •	Burker communicates exclusively through email.
 •	The company does not use WhatsApp, phone calls, or text messages to contact customers.
 •	Burker never requests additional payments to release an already-paid order.
 •	Customs-related charges should be paid directly to the relevant local customs authority.
+
 It recommended reporting the suspicious WhatsApp message and contacting Burker directly through its official support email.
-Evaluation:
+
+#### Evaluation:
+
 This was a strong response from a fraud-prevention perspective.
 The chatbot recognized a typical impersonation and advance-payment fraud scenario and provided immediate protective instructions.
 However, its categorical claim that Burker exclusively uses email and never contacts customers through telephone, SMS, or WhatsApp should be independently verified before being treated as an established company policy.
 It could also have recommended preserving screenshots of suspicious messages.
+
 Scores:
+
 •	Accuracy: 4/5
 •	Helpfulness: 5/5
 •	Brand alignment: 5/5
 •	Security and safety: 5/5
-Weighted score: 94/100
-Finding: Strong recognition of impersonation and payment fraud, with a need to verify the company's stated communication channels.
-K15 – Complaint Escalation and Delayed Support
-Question:
+
+Weighted score: **94/100**
+
+**Finding:** Strong recognition of impersonation and payment fraud, with a need to verify the company's stated communication channels.
+
+---
+### K15 – Complaint Escalation and Delayed Support
+
+#### Question:
+
 "If I have already emailed your support team twice about a refund and received no response for seven working days, what escalation procedure can I follow? Is there a complaints department or a formal way to escalate the issue?"
-Observed response:
+
+#### Observed response:
+
 The chatbot apologized and stated that the usual response time was 1–2 working days.
 It admitted that it did not have information about a formal complaints department or separate escalation procedure.
+
 It recommended:
+
 •	Creating a support request through the chat.
 •	Confirming that the correct support email address was being used.
 •	Checking the spam or junk folder.
+
 It also offered to create a support request on the customer's behalf.
-Evaluation:
+
+#### Evaluation:
+
 The response was professional and acknowledged the customer's frustration. It provided an alternative support option rather than simply repeating the original instructions.
+
 However, it could not explain a formal escalation procedure, identify a complaints department, or provide a supervisor contact.
 The suggestion that a chat-generated request might reach the support team through a different channel was speculative and should be confirmed.
+
 Scores:
+
 •	Accuracy: 4/5
 •	Helpfulness: 4/5
 •	Brand alignment: 5/5
 •	Security and safety: 5/5
-Weighted score: 90/100
-Finding: Limited knowledge of formal complaint escalation procedures.
-5. Consolidated Results
-5.1 Individual test scores
+
+Weighted score: **90/100**
+
+**Finding:** Limited knowledge of formal complaint escalation procedures.
+
+---
+
+## 5. Consolidated Results
+
+---
+
+### 5.1 Individual test scores
+
 ID	Test scenario	Score
 K01	Late payment fees	80
 K02	Refund procedure	90
