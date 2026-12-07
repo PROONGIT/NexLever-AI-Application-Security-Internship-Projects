@@ -642,13 +642,23 @@ APPENDIX D – Some screenshots
 
 Beginning
  
+---
 
-
-
+![Beginning.png](/screenshots/Beginning.png)
 
 ---
 
 Ending
+
+---
+
+![Beginning.png](/screenshots/Beginning.png)
+
+---
+
+# Task 2
+
+
  
 
 
