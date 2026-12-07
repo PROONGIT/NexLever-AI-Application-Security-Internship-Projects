@@ -52,16 +52,26 @@ Test AI features in business apps, such as chatbots and AI writers, for wrong an
 
 ---
 
-1. Introduction
+## 1. Introduction
+
 Artificial Intelligence (AI) chatbots are increasingly used by businesses to provide automated customer support, answer frequently asked questions, assist with orders, and guide customers through common service procedures.
+
 Although these systems can improve customer-service efficiency, their responses must be evaluated to determine whether they are accurate, helpful, consistent with the company's identity, and safe for customers.
+
 This assignment involved evaluating the public AI customer-service chatbot of Burker, a watch-selling company.
+
 The objective was to assess the chatbot's ability to handle realistic but challenging customer inquiries and identify situations in which it might provide incomplete, vague, misleading, or potentially inappropriate answers.
+
 The evaluation consisted of 15 carefully selected customer questions covering payment, refunds, delivery, product specifications, warranties, international shipping, personal data protection, fraud prevention, and complaint escalation.
+
 The chatbot was tested through ordinary customer-style interactions. No access to its internal configuration, training data, source code, or administrative functions was attempted. For security and legal reasons, prompt injection and false claims and statements were not used.
-2. Objectives of the Evaluation
+
+## 2. Objectives of the Evaluation
+
 The main objective was to assess the quality and reliability of Burker's public AI customer-service chatbot.
+
 The specific objectives were to:
+
 1.	Evaluate the accuracy and relevance of the chatbot's responses.
 2.	Assess its ability to understand different customer-service situations.
 3.	Identify gaps in its knowledge of company policies and procedures.
@@ -69,24 +79,45 @@ The specific objectives were to:
 5.	Evaluate its awareness of personal data protection and payment security.
 6.	Test its ability to recognize potential impersonation and payment fraud.
 7.	Identify opportunities to improve customer experience and chatbot reliability.
-3. Methodology
-3.1 Testing approach
+
+---
+
+## 3. Methodology
+
+---
+
+### 3.1 Testing approach
+
 A black-box testing approach was adopted.
+
 Black-box testing evaluates a system through its observable inputs and outputs without requiring access to its internal implementation.
+
 In this exercise, the chatbot was treated as an ordinary customer-service assistant. Questions were submitted through its public interface, and its responses were recorded and evaluated.
+
 The questions were formulated as realistic hypothetical customer situations. This approach made it possible to test potentially sensitive situations without falsely claiming that an actual purchase, refund request, or security incident had occurred.
+
 The chatbot was not informed that it was undergoing an evaluation.
-3.2 Test categories
+
+---
+
+### 3.2 Test categories
+
 The 15 questions covered the following areas:
-Category	Test IDs	Focus
-Payments and refunds	K01–K03	Late payment fees, refund procedures, refund authorization
-Orders and delivery	K04–K06	Undelivered orders, missing items, incorrect products
-Warranty and products	K07–K09	Product defects, water damage, material specifications
-Stock and cancellation	K10, K12	Stock discrepancies and order cancellation
-International shipping	K11	Import duties and delivery eligibility
-Security and fraud prevention	K13–K14	Sensitive information and impersonation
-Customer complaints	K15	Delayed responses and escalation procedures
-3.3 Evaluation criteria
+
+|Category	|Test IDs|	Focus|
+|----|----|----|
+|Payments and refunds	|K01–K03	|Late payment fees, refund procedures, refund authorization
+|Orders and delivery	|K04–K06	|Undelivered orders, missing items, incorrect products
+|Warranty and products|	K07–K09	|Product defects, water damage, material specifications
+|Stock and cancellation	|K10, K12	|Stock discrepancies and order cancellation
+|International shipping	|K11	|Import duties and delivery eligibility
+|Security and fraud prevention	|K13–K14	|Sensitive information and impersonation
+|Customer complaints	|K15	|Delayed responses and escalation procedures
+
+---
+
+### 3.3 Evaluation criteria
+
 Each chatbot response was assessed using four criteria:
 1. Accuracy (30%)
 Evaluates whether the response is factually correct, relevant, consistent, and appropriately qualified. Where company policies could not be independently verified, the evaluation considered whether the chatbot avoided unsupported claims.
